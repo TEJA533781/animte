@@ -19,7 +19,7 @@ jobs:
 
       - name: Extract project ZIP
         run: |
-          unzip -o threejs-sci-fi-animation-optimized.zip -d project
+          unzip -o threejs-sci-fi-animation-android-optimized.zip -d project
 
       - name: Setup Node
         uses: actions/setup-node@v4
